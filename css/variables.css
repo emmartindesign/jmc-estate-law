@@ -1,96 +1,104 @@
 /* ==========================================================================
    JMC ESTATE LAW — DESIGN SYSTEM VARIABLES
    ==========================================================================
-   Client: JMC Estate Law (Jeffrey M. Cohen, Esq.)
-   Aesthetic: Refined Editorial Legal Practice — Dignified, High-Contrast,
-              Architectural, Trustworthy, Accessible (WCAG AA Compliant).
-   Explicitly avoids AI cliches (no neon blobs, no pill eyebrows, no icon circles).
+   Attorney: Jonathan Crowley (Chicagoland, IL — Solo Estate Planning Practice)
+   Aesthetic: Warm, Approachable, Human-First Editorial.
+   Color Policy: Strictly uses the 5 provided brand swatches + white/off-white
+                 (and rgba tints derived directly from those 5 swatches).
+   Accessibility: WCAG AA compliant contrast pairings throughout.
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
    Google Fonts Import
-   Headings: Cormorant Garamond (High-end editorial legal serif)
-   Body: Plus Jakarta Sans (Clean, legible, modern humanist sans-serif)
+   Headings: Lora (Warm, human, approachable serif)
+   Body: Plus Jakarta Sans (Friendly, legible, modern humanist sans-serif)
    -------------------------------------------------------------------------- */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
 
 :root {
   /* ========================================================================
-     1. BRAND PALETTE (From User Swatches)
+     1. BRAND PALETTE (Exact 5 Provided Swatches + White/Off-White)
      ======================================================================== */
-  /* Swatch 1: Primary Brand & Headings (Deep coastal evergreen / slate-teal) */
+  /* Swatch 1: Deep Spruce — grounded headings, primary actions, warmth anchor */
   --color-spruce: #1E454D;
-  --color-spruce-dark: #132E34;
-  --color-spruce-light: #2C5F69;
+  --color-spruce-90: rgba(30, 69, 77, 0.90);
+  --color-spruce-12: rgba(30, 69, 77, 0.12);
+  --color-spruce-08: rgba(30, 69, 77, 0.08);
+  --color-spruce-05: rgba(30, 69, 77, 0.05);
 
-  /* Swatch 2: Secondary / Borders / Subdued accents */
+  /* Swatch 2: Slate Gray — calm borders, quiet icons, secondary accents */
   --color-slate-gray: #678186;
-  --color-slate-gray-dark: #4F6468;
-  --color-slate-gray-light: #90A4A8;
+  --color-slate-gray-40: rgba(103, 129, 134, 0.40);
+  --color-slate-gray-20: rgba(103, 129, 134, 0.20);
 
-  /* Swatch 3: Light Neutral / Subtle Card Surfaces */
+  /* Swatch 3: Sage Mist — soft section backdrops, cards, gentle matting */
   --color-sage-mist: #CED4D0;
-  --color-sage-mist-tint: #F2F5F3;
-  --color-sage-mist-border: #BDC5C0;
+  --color-sage-mist-45: rgba(206, 212, 208, 0.45);
+  --color-sage-mist-28: rgba(206, 212, 208, 0.28);
+  --color-sage-mist-18: rgba(206, 212, 208, 0.18);
 
-  /* Swatch 4: Interactive Accent & Focus Rings */
+  /* Swatch 4: Seafoam — welcoming highlight, warmth driver, interactive accents */
   --color-seafoam: #7BB4B2;
-  --color-seafoam-dark: #3F7573;
-  --color-seafoam-light: #B4D6D5;
+  --color-seafoam-35: rgba(123, 180, 178, 0.35);
+  --color-seafoam-22: rgba(123, 180, 178, 0.22);
+  --color-seafoam-14: rgba(123, 180, 178, 0.14);
+  --color-seafoam-08: rgba(123, 180, 178, 0.08);
 
-  /* Swatch 5: High-Contrast Body Text (Rich Charcoal) */
+  /* Swatch 5: Charcoal — high-contrast body text & deep hover states */
   --color-charcoal: #29313A;
-  --color-charcoal-deep: #1A2026;
+  --color-charcoal-80: rgba(41, 49, 58, 0.80);
+  --color-charcoal-72: rgba(41, 49, 58, 0.72);
+  --color-charcoal-10: rgba(41, 49, 58, 0.10);
+
+  /* Neutrals: White & Soft Off-White */
+  --color-white: #FFFFFF;
+  --color-off-white: #F7F9F8;
 
   /* ========================================================================
      2. SEMANTIC COLOR TOKENS (WCAG AA Compliant)
      ======================================================================== */
-  /* Brand role assignments */
   --color-primary: var(--color-spruce);
-  --color-primary-hover: var(--color-spruce-dark);
-  --color-primary-active: #0D2024;
+  --color-primary-hover: var(--color-charcoal);
+  --color-primary-dark: var(--color-charcoal);
+  --color-primary-active: var(--color-charcoal);
 
   --color-secondary: var(--color-slate-gray);
-  --color-secondary-hover: var(--color-slate-gray-dark);
-
   --color-accent: var(--color-seafoam);
-  --color-accent-dark: var(--color-seafoam-dark);
-  --color-accent-light: var(--color-seafoam-light);
+  --color-accent-soft: var(--color-seafoam-22);
 
   /* Backgrounds & Surfaces */
-  --color-bg-base: #F9FAF9;          /* Warm neutral paper canvas */
-  --color-surface: #FFFFFF;          /* Pure white card and container surface */
-  --color-surface-muted: var(--color-sage-mist-tint); /* Subtle section tint */
-  --color-surface-alt: #EDF1EE;      /* Secondary surface layer */
-  --color-surface-inverse: var(--color-spruce); /* Dark premium surface (footer, hero banner) */
+  --color-bg-base: var(--color-off-white);
+  --color-surface: var(--color-white);
+  --color-surface-sage: rgba(206, 212, 208, 0.26);
+  --color-surface-seafoam: rgba(123, 180, 178, 0.11);
+  --color-surface-inverse: var(--color-spruce);
 
-  /* Text & Typography */
-  --color-text-main: var(--color-charcoal);      /* Primary high-contrast body (13.7:1 on white) */
-  --color-text-headings: var(--color-spruce);    /* Authoritative serif headings (8.7:1 on white) */
-  --color-text-muted: #516265;                   /* Subdued text passing WCAG AA (5.2:1 on white) */
-  --color-text-subtle: #6A7B7E;                  /* Caption/helper text */
-  --color-text-inverse: #FFFFFF;                 /* White text on dark surfaces */
-  --color-text-inverse-muted: #D3DAD6;           /* Subdued text on dark surfaces (5.6:1 on spruce) */
+  /* Text & Typography (all >= 4.5:1 on their intended backgrounds) */
+  --color-text-main: var(--color-charcoal);          /* 13.3:1 on white */
+  --color-text-headings: var(--color-spruce);        /* 10.4:1 on white */
+  --color-text-muted: var(--color-charcoal-72);      /* ~6.9:1 on white */
+  --color-text-subtle: var(--color-charcoal-72);     /* ~6.9:1 on white */
+  --color-text-inverse: var(--color-white);          /* 10.4:1 on spruce */
+  --color-text-inverse-muted: var(--color-sage-mist);/* 6.8:1 on spruce */
 
   /* Borders & Dividers */
-  --color-border: #D3DAD6;           /* Structural card and section border */
-  --color-border-subtle: #E6EAE7;    /* Subtle divider rules */
-  --color-border-strong: var(--color-slate-gray); /* Emphasized architectural borders */
-  --color-border-inverse: rgba(255, 255, 255, 0.16); /* Border on dark spruce */
+  --color-border: var(--color-sage-mist);
+  --color-border-subtle: rgba(206, 212, 208, 0.65);
+  --color-border-strong: var(--color-slate-gray);
+  --color-border-inverse: rgba(255, 255, 255, 0.18);
 
-  /* States & Interaction */
+  /* Interactive Focus & Form States (derived strictly from brand swatches) */
   --color-focus: var(--color-spruce);
-  --color-focus-ring: rgba(30, 69, 77, 0.35);
-  --color-focus-accent: var(--color-seafoam);
-  --color-error: #9A2C2C;
-  --color-error-bg: #FDF3F3;
-  --color-success: #236545;
-  --color-success-bg: #F1F8F4;
+  --color-focus-ring: rgba(123, 180, 178, 0.45);
+  --color-error: var(--color-spruce);
+  --color-error-bg: var(--color-sage-mist-28);
+  --color-success: var(--color-spruce);
+  --color-success-bg: var(--color-seafoam-22);
 
   /* ========================================================================
      3. TYPOGRAPHY
      ======================================================================== */
-  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 
   --font-heading: var(--font-serif);
@@ -101,13 +109,13 @@
   --text-xs: 0.75rem;       /* 12px */
   --text-sm: 0.875rem;      /* 14px */
   --text-base: 1rem;        /* 16px */
-  --text-md: 1.125rem;      /* 18px */
-  --text-lg: 1.25rem;       /* 20px */
-  --text-xl: 1.5rem;        /* 24px */
-  --text-2xl: 1.875rem;     /* 30px */
-  --text-3xl: 2.25rem;      /* 36px */
-  --text-4xl: 2.875rem;     /* 46px */
-  --text-5xl: 3.5rem;       /* 56px */
+  --text-md: 1.0625rem;     /* 17px */
+  --text-lg: 1.1875rem;     /* 19px */
+  --text-xl: 1.375rem;      /* 22px */
+  --text-2xl: 1.625rem;     /* 26px */
+  --text-3xl: 2rem;         /* 32px */
+  --text-4xl: 2.5rem;       /* 40px */
+  --text-5xl: 3.125rem;     /* 50px */
 
   /* Font Weights */
   --weight-regular: 400;
@@ -117,18 +125,16 @@
 
   /* Line Heights */
   --leading-none: 1.0;
-  --leading-tight: 1.18;
-  --leading-snug: 1.32;
-  --leading-normal: 1.6;
-  --leading-relaxed: 1.75;
+  --leading-tight: 1.22;
+  --leading-snug: 1.38;
+  --leading-normal: 1.65;
+  --leading-relaxed: 1.78;
 
   /* Letter Spacing */
-  --tracking-tighter: -0.025em;
-  --tracking-tight: -0.01em;
+  --tracking-tight: -0.015em;
   --tracking-normal: 0em;
-  --tracking-wide: 0.04em;
-  --tracking-wider: 0.08em;
-  --tracking-widest: 0.14em;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.06em;
 
   /* ========================================================================
      4. SPACING SCALE
@@ -145,43 +151,41 @@
   --space-16: 4rem;         /* 64px */
   --space-20: 5rem;         /* 80px */
   --space-24: 6rem;         /* 96px */
-  --space-32: 8rem;         /* 128px */
 
   /* Section Padding */
-  --section-padding-y: var(--space-20);
+  --section-padding-y: clamp(3.75rem, 6.5vw, 5.75rem);
   --section-padding-y-sm: var(--space-12);
 
   /* ========================================================================
-     5. LAYOUT & CONTAINERS
+     5. LAYOUT, CONTAINERS & SOFTER WARM GEOMETRY
      ======================================================================== */
-  --container-max: 1200px;
-  --container-narrow: 820px;
-  --container-wide: 1360px;
-  --header-height: 84px;
+  --container-max: 1180px;
+  --container-narrow: 800px;
+  --header-height: 82px;
 
-  /* Editorial geometry: refined, crisp, restrained corners (no pill bubbles) */
-  --radius-none: 0px;
-  --radius-sm: 2px;
-  --radius-md: 4px;
-  --radius-lg: 6px;
+  /* Soft, inviting rounded corners */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
 
   /* ========================================================================
-     6. ARCHITECTURAL ELEVATION & SHADOWS
-     Quiet, natural ambient shadows — no blurred glowing neon orbs
+     6. SOFT AMBIENT SHADOWS (Tinted with Deep Spruce)
      ======================================================================== */
   --shadow-none: none;
-  --shadow-subtle: 0 1px 3px rgba(30, 69, 77, 0.04);
-  --shadow-card: 0 2px 8px rgba(30, 69, 77, 0.05), 0 1px 2px rgba(30, 69, 77, 0.03);
-  --shadow-card-hover: 0 8px 24px rgba(30, 69, 77, 0.08), 0 2px 4px rgba(30, 69, 77, 0.03);
-  --shadow-elevated: 0 12px 36px rgba(30, 69, 77, 0.1);
-  --shadow-drawer: -4px 0 24px rgba(26, 32, 38, 0.15);
+  --shadow-subtle: 0 2px 10px rgba(30, 69, 77, 0.05);
+  --shadow-card: 0 6px 22px rgba(30, 69, 77, 0.06), 0 1px 3px rgba(30, 69, 77, 0.04);
+  --shadow-card-hover: 0 14px 34px rgba(30, 69, 77, 0.10), 0 3px 8px rgba(30, 69, 77, 0.05);
+  --shadow-elevated: 0 20px 48px rgba(30, 69, 77, 0.13);
+  --shadow-drawer: -8px 0 32px rgba(41, 49, 58, 0.18);
 
   /* ========================================================================
      7. TRANSITIONS & ANIMATION
      ======================================================================== */
-  --transition-fast: 150ms ease;
-  --transition-base: 240ms cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-slow: 380ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 160ms ease;
+  --transition-base: 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 320ms cubic-bezier(0.16, 1, 0.3, 1);
 
   /* ========================================================================
      8. Z-INDEX SYSTEM

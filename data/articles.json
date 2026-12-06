@@ -1,56 +1,80 @@
 [
   {
     "id": "art-1",
-    "title": "Revocable Living Trusts vs. Traditional Wills: What Every Family Needs to Know",
-    "source": "American Bar Association",
-    "url": "https://www.americanbar.org/groups/real_property_trust_estate/resources/estate_planning/revocable_trusts/",
-    "date": "October 14, 2026",
-    "summary": "An in-depth legal overview examining how revocable living trusts bypass public probate court, maintain family financial privacy, and establish seamless management in the event of unexpected incapacity.",
-    "readTime": "6 min read"
+    "title": "Why Single & Child-Free Adults Need an Estate Plan More Than They Think",
+    "category": "Single & Child-Free",
+    "readTime": "4 min read",
+    "summary": "When you don't have a spouse or kids, it's easy to assume you can skip estate planning. Here's who state law puts in charge if you're ever incapacitated—and how to choose your own advocates instead.",
+    "body": [
+      "One of the biggest myths in estate planning is that you only need legal documents once you get married, buy a house, or have kids. In reality, single and child-free adults often benefit from an estate plan even more—because there's no built-in partner automatically next in line to help.",
+      "Think about what happens if you're in a car accident or sidelined by an unexpected medical issue. Without a Healthcare Power of Attorney and a Financial Power of Attorney, doctors and banks can't simply take instructions from your closest friend or roommate. Instead, Illinois default laws look to biological relatives—parents, siblings, or more distant family—or force loved ones to ask a court for guardianship.",
+      "The same goes for everything you leave behind: your savings, your car, your sentimental items, and even your pets. Putting a simple will and powers of attorney in place ensures the exact people you trust most have the legal authority to show up for you."
+    ],
+    "takeaway": "Key takeaway: Being single doesn't mean you don't need a plan—it means writing down your own choices is the only way to keep default state rules from choosing for you."
   },
   {
     "id": "art-2",
-    "title": "Why Naming Beneficiaries on Retirement Accounts Isn't Always Enough",
-    "source": "Kiplinger's Personal Finance",
-    "url": "https://www.kiplinger.com/retirement/estate-planning/beneficiary-designation-mistakes",
-    "date": "September 28, 2026",
-    "summary": "Direct beneficiary designations on 401(k)s and IRAs legally override wills, but outdated designations or naming minor children directly can trigger court conservatorships and unintended tax consequences.",
-    "readTime": "5 min read"
+    "title": "Chosen Family & Queer Estate Planning: Making Sure Your People Have a Voice",
+    "category": "LGBTQ+ & Chosen Family",
+    "readTime": "5 min read",
+    "summary": "Default laws still lean heavily on biology and marriage. Learn how healthcare directives, powers of attorney, and wills ensure your partner or chosen family—not estranged relatives—are legally empowered.",
+    "body": [
+      "Even with marriage equality, state default laws were written around traditional biological and marital family trees. If you are unmarried, estranged from relatives, or simply closer to chosen family than to your family of origin, the law will not automatically recognize the people who actually know you best.",
+      "Without written estate planning documents, an unmarried partner or lifelong best friend can be shut out of hospital room decisions, blocked from paying your rent or managing accounts during an emergency, and left with nothing under state intestacy rules—while estranged biological relatives inherit legal authority by default.",
+      "With properly executed Illinois Healthcare Directives, Durable Powers of Attorney, HIPAA authorizations, and a Will (or Trust where appropriate), you take that guesswork off the table. You explicitly name who can speak for you, who receives your belongings, and who should not be in charge."
+    ],
+    "takeaway": "Key takeaway: Estate planning is one of the strongest, most affirming tools queer and unmarried people have to give chosen family real legal standing."
   },
   {
     "id": "art-3",
-    "title": "Estate Planning for Blended Families: Balancing Spousal Support and Children's Legacies",
-    "source": "Estate Planning Review",
-    "url": "https://www.estateplanningreview.com/articles/blended-families-qtip-trusts",
-    "date": "August 19, 2026",
-    "summary": "Proven legal strategies for second marriages and blended families, including marital trusts and structured distribution schedules designed to support a surviving spouse while protecting children's inheritances.",
-    "readTime": "8 min read"
+    "title": "Married Doesn't Always Mean Automatic: Common Myths About Spousal Inheritance",
+    "category": "Marriage Myths",
+    "readTime": "4 min read",
+    "summary": "Many married couples assume a surviving spouse automatically inherits 100% of everything. In Illinois, dying without a will when you have children can split your estate in ways that surprise most families.",
+    "body": [
+      "Most married couples are genuinely surprised to learn that marriage alone does not guarantee your spouse automatically inherits everything in your name.",
+      "Under Illinois intestacy law (the default rules that apply when someone dies without a will), if you leave behind both a spouse and children or other descendants, your surviving spouse inherits half of your probate estate and your children inherit the other half. If your children are minors, that can trigger court supervision over money you assumed would simply go to your spouse to support the household.",
+      "Even for couples without children, marriage doesn't automatically let your spouse manage every individual financial account, retirement plan, or medical decision smoothly during incapacity. A straightforward plan removes those surprises and keeps things simple when your partner needs it most."
+    ],
+    "takeaway": "Key takeaway: Don't assume a marriage certificate acts as an estate plan—a clear will and powers of attorney make sure your spouse is actually protected the way you expect."
   },
   {
     "id": "art-4",
-    "title": "The Cost of Waiting: How Statutory Intestacy Laws Distribute Property Without an Estate Plan",
-    "source": "National Academy of Elder Law Attorneys",
-    "url": "https://www.naela.org/resources/public-resources/intestate-succession-overview",
-    "date": "July 22, 2026",
-    "summary": "When an individual passes away without valid documents, state statutes strictly dictate distribution. Unmarried partners, stepchildren, and close friends receive zero legal recognition under default laws.",
-    "readTime": "7 min read"
+    "title": "Parents: Why Naming Beneficiaries on Life Insurance Isn't Enough",
+    "category": "For Parents",
+    "readTime": "5 min read",
+    "summary": "Listing your spouse or kids on a 401(k) or life insurance policy is a smart step, but it doesn't nominate legal guardians—and leaving money directly to minors creates unexpected court hurdles.",
+    "body": [
+      "Checking the beneficiary box on your workplace life insurance or retirement account feels responsible—and it is a helpful piece of the puzzle. But on its own, it leaves two huge gaps for parents of minor children.",
+      "First, beneficiary forms only move money; they cannot legally nominate who should raise your children if neither parent is able to. Without a will nominating guardians, a judge has to decide who steps in without knowing your clear wishes.",
+      "Second, financial institutions will not hand a life insurance payout or retirement account directly to a minor child. If a minor is named directly as a beneficiary, a court typically has to appoint a custodian or guardian of the estate to oversee the funds—and once the child turns 18, they receive the entire balance outright with no guardrails. Coordinating your will, trust options, and beneficiary designations keeps everything working together smoothly."
+    ],
+    "takeaway": "Key takeaway: Beneficiary designations are just one piece—parents need guardian nominations and a thoughtful plan for how money is managed for young kids."
   },
   {
     "id": "art-5",
-    "title": "The 4 Essential Legal Safeguards Every Parent of Minor Children Must Put in Place",
-    "source": "American Bar Association",
-    "url": "https://www.americanbar.org/groups/real_property_trust_estate/resources/family-guardianship-planning/",
-    "date": "June 11, 2026",
-    "summary": "A practical checklist for young parents detailing formal testamentary guardianship nominations, temporary emergency caregiver authorizations, and trust milestones to avoid court-supervised child custody hearings.",
-    "readTime": "5 min read"
+    "title": "You Don't Need to Be Wealthy to Need an Estate Plan",
+    "category": "Everyday Planning",
+    "readTime": "4 min read",
+    "summary": "From medical emergencies and paying rent during a hospital stay to caring for pets and passing down meaningful items, here's why an estate plan matters even if you don't think you 'own enough.'",
+    "body": [
+      "The word 'estate' makes people picture sprawling mansions and stock portfolios—which is why so many adults think, 'I don't own enough for this to be worth it.'",
+      "In truth, your estate is simply everything you have and every decision tied to your life: your checking account, your car, your lease, your pets, your digital accounts, your family photos, and—most importantly—your own medical care and financial independence while you're alive.",
+      "Estate planning is just as much about protecting you while you're living (through healthcare and financial powers of attorney) as it is about distributing belongings later. Putting clear instructions in writing is one of the kindest gifts you can give the people who care about you, no matter what your net worth looks like."
+    ],
+    "takeaway": "Key takeaway: If you're over 18 and care about who makes decisions for you in an emergency, you have more than enough reason to have basic documents in place."
   },
   {
     "id": "art-6",
-    "title": "Digital Assets and Estate Administration: Safeguarding Online Accounts and Digital Legacies",
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/personal-finance/digital-estate-planning-passwords-executors",
-    "date": "May 30, 2026",
-    "summary": "From photo cloud vaults and business emails to financial credentials, executors face federal anti-hacking statutes unless clients grant explicit digital fiduciary powers in their core estate planning documents.",
-    "readTime": "6 min read"
+    "title": "Putting Off Estate Planning? Here's How Simple Starting Actually Is",
+    "category": "Getting Started",
+    "readTime": "3 min read",
+    "summary": "It's completely normal to procrastinate on wills and powers of attorney. Here's what you actually need to bring to a first conversation (spoiler: almost nothing) so you can finally check it off your list.",
+    "body": [
+      "Almost everyone I talk to starts with the exact same confession: 'I've been meaning to do this for years.' You're not behind, and you're not doing anything wrong. Estate planning doesn't feel urgent until a scare happens to you or someone you love—and the thought of tracking down an intimidating lawyer makes it easy to push to next month.",
+      "The good news is you don't need spreadsheets, binders, or legal vocabulary just to start. For our first conversation, all you really need is a general sense of who the important people in your life are and whatever questions are sitting in the back of your mind.",
+      "I'll walk you through your options step by step, answer every question in plain English, and handle the legal drafting so you can finally cross this off your mental to-do list and get back to living your life."
+    ],
+    "takeaway": "Key takeaway: You don't have to have everything figured out before reaching out—starting a casual conversation is the hardest part, and I'm here to make it easy."
   }
 ]
